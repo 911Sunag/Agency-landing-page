@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+:root {
+  --Grey-950: hsl(212, 27%, 19%);
+  --Grey-600: hsl(213, 9%, 39%);
+  --Grey-550: hsl(232, 10%, 55%);
+  --Grey-400: hsl(210, 4%, 67%);
+  --White: hsl(0, 100%, 100%);
+  --Red-400: hsl(7, 99%, 70%);
+  --Yellow-500: hsl(51, 100%, 49%);
+  --Green-800-graphic-design-text: hsl(167, 40%, 24%);
+  --Blue-800-photography-text: hsl(198, 62%, 26%);
+  --Green-500-footer: hsl(167, 34%, 41%);
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+header{
+   background: url("images/desktop/image-header.jpg");
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center;
+   min-height: 100vh;
+   padding: 2rem;
+}
+nav{
+  max-width: 100vw;
+  display: flex;
+  justify-content: space-between;
+}
+nav img{
+    width: 20%;
+    height: auto;
+}
+nav .nav-links{
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+}
+.nav-links a{
+    text-decoration: none;
+    font-family: "Barlow",sans-serif;
+    align-self: center;
+    font-weight: 600;
+    color: var(--White);
+    font-size: 1rem;
+}
+.nav-links button{
+    padding: 1rem 3rem;
+    border: none;
+    border-radius: 50px;
+    background-color: var(--White);
+    color: black;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 1rem;
+    font-family: "Fraunces",sans-serif;
+}
+.nav-links button:hover{
+    background-color: rgba(0, 0, 0, 0.1);
+    color: var(--White);
+    cursor: pointer;
+}
+header section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5.5rem;
+    margin-top: 5rem;
+}
+header section h1{
+    font-family: "Fraunces",sans-serif;
+    font-size: 2.5rem;
+    color: var(--White);
+    text-transform: uppercase;
+    letter-spacing: 0.8rem;
+}
+.hero-main{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    
+}
+.info1{
+   grid-column: 1 / 2;
+   grid-row: 1 / 2;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   gap: 2rem;
+   padding: 5rem;
+}
+.info1 h1{
+    font-size: 5rem;
+    font-family: "Fraunces",sans-serif;
+    font-weight: 900;
+    color: var(--Grey-950);
+}
+.info1 p{
+    font-family: "Barlow",sans-serif;
+    color: var(--Blue-800-photography-text);
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 2.3rem;
+}
+.info1 small{
+    text-transform: uppercase;
+    font-family: "Fraunces",sans-serif;
+    font-weight: 700;
+    text-decoration: 0.5em underline hsl(51, 100%, 78%);
+    font-size: 1.2em;
+}
+.info1 small:hover{
+    text-decoration: 0.5em underline hsl(51, 100%, 49%);
+    cursor: pointer;
+}
+.eggpic{
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    background: url("images/desktop/image-transform.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
+.glasspic{
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    background: url("images/desktop/image-stand-out.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.info2{
+   grid-column: 2 / 3;
+    grid-row: 2 / 3;;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   gap: 2rem;
+   padding: 5rem;
+}
+.info2 h1{
+    font-size: 5rem;
+    font-family: "Fraunces",sans-serif;
+    font-weight: 900;
+    color: var(--Grey-950);
+}
+.info2 p{
+    font-family: "Barlow",sans-serif;
+    color: var(--Blue-800-photography-text);
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 2.3rem;
+}
+.info2 small{
+    text-transform: uppercase;
+    font-family: "Fraunces",sans-serif;
+    font-weight: 700;
+    text-decoration: 0.5em underline hsl(7, 100%, 81%);
+    font-size: 1.2em;
+}
+.info2 small:hover{
+    text-decoration: 0.5em underline hsl(7, 99%, 70%);
+    cursor: pointer;
+}
+.pic1{
+    grid-column: 1 / 2;
+    grid-row: 3 /4;
+    background: url("images/desktop/image-graphic-design.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    gap: 1rem;
+    padding: 7rem;
+}
+.pic1 h1{
+    font-family: "Fraunces",sans-serif;
+    font-weight: 900;
+    color: var(--Green-800-graphic-design-text);
+}
+.pic1 p{
+    font-size: 1.5rem;
+    text-align: center;
+    color: var(--Green-800-graphic-design-text);
+    font-family: "Barlow",sans-serif;
+    font-weight: 600;
+    line-height: 2.2rem;
+}
+.pic2{
+    grid-column: 2 / 3;
+    grid-row: 3 /4;
+    background: url("images/desktop/image-photography.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    gap: 1rem;
+    padding: 7rem;
+}
+.pic2 h1{
+    font-family: "Fraunces",sans-serif;
+    font-weight: 900;
+    color: var(--Blue-800-photography-text);
+}
+.pic2 p{
+    font-size: 1.5rem;
+    text-align: center;
+    color: var(--Blue-800-photography-text);
+    font-family: "Barlow",sans-serif;
+    font-weight: 600;
+    line-height: 2.2rem;
+}
+
+
+.clients{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+.text-heading h1{
+    text-transform: uppercase;
+    padding: 5rem;
+    font-family: "Fraunces",sans-serif;
+    font-weight: 900;
+    font-size: 1.8rem;
+    color: var(--Grey-400);
+    letter-spacing: 0.3rem;
+}
+.testmon{
+    display: flex;
+    padding: 0 5rem;
+}
+.test1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5rem;  
+}
+.test1 img{
+    border-radius: 50%;
+    width: 30%;
+}
+.test1 p{
+    text-align: center;
+    padding: 2rem 0;
+    font-family: "Barlow",sans-serif;
+    font-weight: 600;
+    color: var(--Grey-600);
+}
+.test1 h4{
+   font-family: "Fraunces",sans-serif;
+   color: var(--Grey-950);
+}
+.test1 small{
+    font-family: "Barlow",sans-serif;
+    color: var(--Grey-550);
+    margin-top: 0.6em;
+}
+.test2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5rem;
+}
+.test2 img{
+    border-radius: 50%;
+    width: 30%;
+}
+.test2 p{
+    text-align: center;
+    padding: 2rem 0;
+    font-family: "Barlow",sans-serif;
+    font-weight: 600;
+    color: var(--Grey-600);
+}
+.test2 h4{
+   font-family: "Fraunces",sans-serif;
+   color: var(--Grey-950);
+}
+.test2 small{
+    font-family: "Barlow",sans-serif;
+    color: var(--Grey-550);
+    margin-top: 0.6em;
+}
+.test3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5rem;
+}
+.test3 img{
+    border-radius: 50%;
+    width: 30%;
+}
+.test3 p{
+    text-align: center;
+    padding: 2rem 0;
+    font-family: "Barlow",sans-serif;
+    font-weight: 600;
+    color: var(--Grey-600);
+}
+.test3 h4{
+   font-family: "Fraunces",sans-serif;
+   color: var(--Grey-950);
+}
+.test3 small{
+    font-family: "Barlow",sans-serif;
+    color: var(--Grey-550);
+    margin-top: 0.6em;
+}
+.all-img{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    background-color: hsl(167, 48%, 58%);
+}
+.all-img .milk{
+    grid-column: 1 / 2;
+}
+.all-img .milk img{
+    width: 100%;
+    height: auto;
+}
+.all-img .oran{
+    grid-column: 2 / 3;
+}
+.all-img .oran img{
+    width: 100%;
+    height: auto;
+}
+.all-img .cone{
+    grid-column: 3 / 4;
+}
+.all-img .cone img{
+    width: 100%;
+    height: auto;
+}
+.all-img .sugar{
+    grid-column: 4 / 5;
+}
+.all-img .sugar img{
+    width: 100%;
+    height: auto;
+}
+footer{
+    background-color: hsl(167, 48%, 58%);
+    font-family: "Fraunces",sans-serif;
+    padding: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+}
+footer h1{
+    text-transform: lowercase;
+    font-weight: 900;
+    font-size: 2.5em;
+    color: var(--Green-500-footer);
+}
+footer .flinks{
+    display: flex;
+    gap: 3rem;
+}
+.flinks a{
+    text-decoration: none;
+    color: var(--Green-500-footer);
+    font-family: "Barlow",sans-serif;
+    font-weight: 700;
+}
+.flinks a:hover{
+    color: var(--White);
+    /* cursor: pointer; */
+}
+.soical{
+    display: flex;
+    gap: 3rem;
+}
+.soical i:hover{
+    color: var(--White);
+    cursor: pointer;
+}
